@@ -16,8 +16,8 @@ Then, it prints the monthly payment and total interest paid, and it creates a lo
 - How to format code for readability
 
 ## Future Improvments
-- Create the table easily without horizontal tab (\t)
-- Make better variable names
+- Make the table stay aligned even with large inputs.
+- Make variable names more efficient and easier to understand.
 
 ## Author
 Created by Timothy Edwards as part of my Computer Science I coursework.
