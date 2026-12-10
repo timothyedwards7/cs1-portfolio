@@ -1,10 +1,14 @@
-# (project name) 
+# Right Triangles
 
 ## Description 
-
+This program reads 3 integers from the user and determines if they could be the sides of a right, acute, or obtuse triangle.
 
 ## Skills Practiced
--
+- if, else, and elif statements
+- python arithmetic
+- getting input
+- variable types
+- conditional operators
 
 ## What I learned
 -
