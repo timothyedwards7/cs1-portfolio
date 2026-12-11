@@ -26,9 +26,11 @@ else:
         intermediate = c
         c = b
         b = intermediate
+        
     if c >= (a + b): #This statement tells the user if they cannot be the sides of any triangle
         print("These could not be the sides of any triangle.")
     else:
+        
         if c**2 == (a**2 + b**2): #These statements tell the user if they can be a right triangle or not and if not itll tell the user if it can be an acute triangle or an obtuse triangle
             print("These could be the sides of a right triangle!")
         else:
