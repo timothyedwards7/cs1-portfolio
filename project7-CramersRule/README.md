@@ -1,10 +1,10 @@
-# (project name) 
+# Cramer's Rule
 
 ## Description 
-
+This program uses Cramer's rule to find the solution of three linear equations with three variables.
 
 ## Skills Practiced
--
+- 
 
 ## What I learned
 -
