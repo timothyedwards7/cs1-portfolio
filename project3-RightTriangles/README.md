@@ -15,7 +15,8 @@ This program reads 3 integers from the user and determines if they could be the 
 - How to use conditional operators.
 
 ## Future Improvments
-- 
+- Improving code readability
+- shortening code length
 
 ## Author
 Created by Timothy Edwards as part of my Computer Science I coursework.
