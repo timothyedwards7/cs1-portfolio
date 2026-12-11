@@ -11,10 +11,11 @@ This program reads 3 integers from the user and determines if they could be the 
 - conditional operators
 
 ## What I learned
--
+- How to use else and elif statements.
+- How to use conditional operators.
 
 ## Future Improvments
--
+- 
 
 ## Author
 Created by Timothy Edwards as part of my Computer Science I coursework.
