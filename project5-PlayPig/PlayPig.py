@@ -24,7 +24,7 @@ def roll_dice(): #generates 2 random integers 1 to 6 then it prints the rolls an
     
     
 def play_pig(player_name): #runs a players turn until they get to 100, lose, or type stop
-    print(player_name + ", it's your turn!")
+    print(f"{player_name}, it's your turn!")
     roll_again = input("Press ENTER to roll or type STOP:\t")
     points = []
     total = 0
@@ -42,12 +42,12 @@ def play_pig(player_name): #runs a players turn until they get to 100, lose, or 
     if total >= 100:
         return points
     else:
-        return "N"
+        return -1
 
 
 #Main Program
 
-#gets the players' names and calls the game function
+#gets the players' names
 print("Welcome to PlayPig!")
 number_of_players = int(input("How many players?\t"))
 players = []
@@ -55,39 +55,39 @@ for player_index in range(number_of_players):
     current_name = input(f"Enter player {player_index + 1} name:\t")
     players.append(current_name.upper())
     
-#creates one list to store the rolls of every player
+#creates one list to store the rolls of every player and calls the game function
 print()
 roll_points = []
 for player in players:
     roll_points += play_pig(player)
     roll_points.append(0)
-    count = 0
     number_of_rolls = []
     print()
     
 #prints the rolls of each player or "did not win" if they didnt win these rolls get decoded from the list made previously
 #also puts the number of rolls for each player in another list
 print("RESULTS:")
+count = 0
 for player in players:
     current_player_points = []
     duplicate_count = count
     for roll in roll_points:
         if duplicate_count == 0:
-            if roll != 0 and roll != "N":
+            if roll != 0 and roll != -1:
                 current_player_points.append(roll)
             else:
                 break
         elif roll == 0:
             duplicate_count -= 1
     if len(current_player_points) > 0:
-        print(player + f": {current_player_points}")
+        print(f"{player}: {current_player_points}")
     else:
-        print(player + ": Did not win.")
+        print(f"{player}: Did not win.")
     number_of_rolls.append(len(current_player_points))
     count += 1
     
 #calculates what the smallest number of rolls is among the players
-minimum = 35
+minimum = 34
 for player_index in range(number_of_players):
     if number_of_rolls[player_index] < minimum and number_of_rolls[player_index] != 0:
         minimum = number_of_rolls[player_index]
@@ -101,11 +101,11 @@ for player_index in range(number_of_players):
 #displays all of the winners using the list from before with all the winning indexes
 if len(winning_indexes) > 0:
     if len(winning_indexes) == 1:
-        print("The winner is " + players[winning_indexes[0]] + f" in {minimum} rolls!")
+        print(f"The winner is {players[winning_indexes[0]]} in {minimum} rolls!")
     else:
         winners = ""
         for i in winning_indexes:
             winners += players[i] + " "
-        print("There is a tie! The winners are " + winners + f"in {minimum} rolls!")
+        print(f"There is a tie! The winners are {winners} in {minimum} rolls!")
 else:
     print("No winner this game.")
