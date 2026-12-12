@@ -21,3 +21,6 @@ Then, it prints the monthly payment and total interest paid, and it creates a lo
 
 ## Author
 Created by Timothy Edwards as part of my Computer Science I coursework.
+
+## Screenshot
+Screenshot 2026-12-11 175219.png
