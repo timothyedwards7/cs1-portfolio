@@ -21,3 +21,6 @@ based on their position and statistics.
 
 ## Author
 Created by Timothy Edwards as part of my Computer Science I coursework.
+
+## Screenshot
+Screenshot 2026-12-11 174248.png
