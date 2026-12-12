@@ -19,3 +19,6 @@ This program uses a custom class to store and display the information collected 
 
 ## Author
 Created by Timothy Edwards as part of my Computer Science I coursework.
+
+## Screenshot
+Screenshot 2026-12-11 180440.png
