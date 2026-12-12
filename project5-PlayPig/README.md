@@ -23,3 +23,31 @@ Created by Timothy Edwards as part of my Computer Science I coursework.
 
 ## Screenshot
 Screenshot 2026-12-11 175436.png
+
+# Project Reflection
+
+## Project Name
+Play Pig
+
+## Why I Chose This Project
+I chose this project because it took some time to code and it was my longest program i made in this class.
+
+## What I Learned
+I learned how to add multiple players in a game ran on the terminal. I learned
+how to store data of a unknown number of rolls for a unknown number of players
+
+## Hardest Part
+The hardest part was getting the ending scoring result to wok correctly and
+display all players that tied.
+
+## What I would Improve
+I would change the games rules so it requires more skill than luck and keeps players engaged.
+
+## Skills Demonstrated
+- Variables
+- Lists
+- Input
+- Output
+- If statements
+- random library
+- arithmetic
