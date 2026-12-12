@@ -20,3 +20,6 @@ This program reads 3 integers from the user and determines if they could be the 
 
 ## Author
 Created by Timothy Edwards as part of my Computer Science I coursework.
+
+## Screenshot
+Screenshot 2026-12-11 175033.png
