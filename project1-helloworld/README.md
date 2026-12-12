@@ -22,3 +22,6 @@ This is my thousandth Python program. It prints a message to the screen.
 
 ## Authur
 Created by Timothy Edwards as part of my Computer Science I coursework.
+
+## Screenshot
+Screenshot 2026-12-11 173441.png
