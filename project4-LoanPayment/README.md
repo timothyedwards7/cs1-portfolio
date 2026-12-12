@@ -24,3 +24,29 @@ Created by Timothy Edwards as part of my Computer Science I coursework.
 
 ## Screenshot
 Screenshot 2026-12-11 175219.png
+
+# Project Reflection
+
+## Project Name
+Loan Payment
+
+## Why I Chose This Project
+I chose this project because i found it interesting and 
+it felt like a step up from previous projects
+
+## What I Learned
+I learned how to break down mathematical equations and
+implement them into a python program.
+
+## Hardest Part
+The hardest part was making sure the amortization table looked correct.
+
+## What I Would Improve
+I would allow the user to change their monthly payment to see how
+it affects the length of the loan and the total interest paid.
+
+## Skills Demonstrated
+- Variables
+- Input
+- Output
+- Arithmetic
