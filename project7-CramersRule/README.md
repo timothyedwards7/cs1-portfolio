@@ -18,3 +18,6 @@ This program uses Cramer's rule to find the solution of three linear equations w
 
 ## Author
 Created by Timothy Edwards as part of my Computer Science I coursework.
+
+## Screenshot
+Screenshot 2026-12-11 180217.png
